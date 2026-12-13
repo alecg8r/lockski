@@ -1,11 +1,6 @@
 {
- "at": "2026-12-13T07:24:53.485756Z",
+ "at": "2026-12-13T07:31:40.309548Z",
  "added": [],
- "errors": [
-  "score 2026-12-13: The read operation timed out",
-  "score 2026-12-12: The read operation timed out",
-  "score 2026-12-11: The read operation timed out",
-  "score 2026-12-10: The read operation timed out"
- ],
+ "errors": [],
  "games": 375
 }

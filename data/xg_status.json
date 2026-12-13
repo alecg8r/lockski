@@ -1,8 +1,6 @@
 {
- "at": "2026-12-13T07:41:23.219199Z",
+ "at": "2026-12-13T07:44:33.816335Z",
  "added": [],
- "errors": [
-  "score 2026-12-12: HTTP Error 500: Internal Server Error"
- ],
+ "errors": [],
  "games": 375
 }
